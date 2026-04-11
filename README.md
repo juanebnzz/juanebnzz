@@ -1,52 +1,61 @@
-# Hey, I'm Juané 👋
+# Juané Boonzaaier
 
-Junior Product Designer who builds what she designs.
+**Junior Product Designer** who designs and builds.
 
-I spent three years inside support teams on international software 
-products — close enough to watch exactly where products failed users. 
-So I started fixing them. A Workday simulator, a stocktaking app, 
-a contractor marketplace, a SaaS pipeline dashboard. None of it was 
-in the job description.
+I spent three years on the frontline of broken software experiences.
+Close enough to watch where products failed users.
+Far enough from the design seat that I had to fix things myself.
 
-That pattern is what I'm making official as a Product Designer.
+So I did.
 
 ---
 
-## What I'm building
+### What I build
 
-| Project | What it does | Stack |
+| | Project | What it solves |
 |---|---|---|
-| [PipelineStudio](https://www.juanebnzz.co.za) | SaaS dashboard making data pipeline complexity visible to non-technical stakeholders | Astro · React · Tailwind · Supabase · Node.js · AWS |
-| [Contractor Hub](https://www.juanebnzz.co.za) | Verified trades marketplace connecting homeowners with contractors | HTML · CSS · JavaScript |
-| [StockIT](https://www.juanebnzz.co.za) | Android barcode scanning app for warehouse stocktaking | Cross-platform |
+| 🔷 | **[PipelineStudio](https://juanebnzz.co.za)** | Makes data pipeline complexity visible to non-technical stakeholders |
+| 🟢 | **[Contractor Hub](https://juanebnzz.co.za)** | Verified trades marketplace — live with real users |
+| 📦 | **[StockIT](https://juanebnzz.co.za)** | Android barcode scanning app for warehouse stocktaking |
 
 ---
 
-## What I work with
+### How I work
 
-**Design:** UX Research · User Flows · Information Architecture · 
-Dashboard Design · Systems Thinking · Figma
+```
+Design thinking  →  User flows & IA  →  Build  →  Ship  →  Iterate
+```
 
-**Code:** HTML · CSS · JavaScript · Astro · React · Node.js · 
-SQL · Supabase · Python · Git
-
----
-
-## What makes me a bit different
-
-Most junior designers can't read a middleware error. 
-I can. I know what an API failure state looks like from 
-the user's side and the engineer's side. 
-I design for the edge cases most people ignore.
+I don't hand off to developers. I am the developer.
+That means I design for real constraints, not ideal conditions.
 
 ---
 
-## Find me
+### Stack
 
-🌐 [Portfolio](https://www.juanebnzz.co.za)  
-💼 [LinkedIn](https://linkedin.com/in/juane-boonzaaier)  
-📩 juanebnz@gmail.com
+**Design**
+Figma · UX Research · Information Architecture · Dashboard Design · Systems Thinking
+
+**Code**
+HTML · CSS · JavaScript · Astro · React · Node.js · Supabase · SQL · Python
 
 ---
 
-*Currently open to remote junior product design roles — UK, EU, US preferred.*
+### Background
+
+BSc Psychology (10+ distinctions) · NWU  
+Application support at scale · MIT Atlas · 1,000+ users  
+UI testing · fintech · HyperBoliq  
+Currently building · Crestline Creative
+
+---
+
+### Find me
+
+🌐 **[juanebnzz.co.za](https://juanebnzz.co.za)**
+&nbsp;&nbsp;&nbsp;LinkedIn **[juane-boonzaaier](https://linkedin.com/in/juane-boonzaaier)**
+&nbsp;&nbsp;&nbsp;Email **[juanebnz@gmail.com](mailto:juanebnz@gmail.com)**
+
+---
+
+*Open to remote junior product design roles — UK, EU, US preferred.*
