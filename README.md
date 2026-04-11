@@ -1,51 +1,52 @@
-# Hi, I'm Juané Boonzaaier! 👋 
+# Hey, I'm Juané 👋
 
-![Astro](https://img.shields.io/badge/Astro-FF5D01?style=for-the-badge&logo=astro&logoColor=white)
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
-![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white)
+Junior Product Designer who builds what she designs.
 
-### 🌟 Application Support Specialist | UI Tester | Aspiring Developer
-I am a solution-oriented professional with a unique background in **Psychology** and a transition into **Computer Science**. I specialize in bridging the gap between complex technical systems and the end-user experience. 
+I spent three years inside support teams on international software 
+products — close enough to watch exactly where products failed users. 
+So I started fixing them. A Workday simulator, a stocktaking app, 
+a contractor marketplace, a SaaS pipeline dashboard. None of it was 
+in the job description.
 
-Currently, I am leveraging **AI-driven development** (Claude, Windsurf) to build modern web applications using the **Astro** framework.
-
----
-
-### 🚀 Quick Stats & Impact
-* **Support Efficiency:** Reduced ticket volume by **45%** through proactive knowledge base management.
-* **User Support:** Assisted over **1,800 users** at MIT with onboarding and technical troubleshooting.
-* **Responsiveness:** Maintained a phone/live chat response time of under **3 minutes**.
-* **Development:** Created a global Tax Calculator and a cross-platform Stocktaking System.
+That pattern is what I'm making official as a Product Designer.
 
 ---
 
-### 🛠 My Tech Stack
-| Frontend & Tools | Languages & Backend | Support & Ops |
-| :--- | :--- | :--- |
-| **Astro**, HTML5, CSS3 | Python, SQL, JavaScript | ServiceNow, Jira |
-| Figma (UI/UX Design) | Java, Node.js | Power BI, AWS Reporting |
-| Windsurf & Claude (AI) | Supabase, GitHub | Microsoft 365 Support |
+## What I'm building
+
+| Project | What it does | Stack |
+|---|---|---|
+| [PipelineStudio](https://www.juanebnzz.co.za) | SaaS dashboard making data pipeline complexity visible to non-technical stakeholders | Astro · React · Tailwind · Supabase · Node.js · AWS |
+| [Contractor Hub](https://www.juanebnzz.co.za) | Verified trades marketplace connecting homeowners with contractors | HTML · CSS · JavaScript |
+| [StockIT](https://www.juanebnzz.co.za) | Android barcode scanning app for warehouse stocktaking | Cross-platform |
 
 ---
 
-### 🏗 Featured Projects
-* **Stock Taking App:** Cross-platform inventory system (iOS, Android, Web) with CSV export functionality.
-* **Event Décor Rental:** Booking application featuring owner alerts and a comprehensive admin dashboard.
-* **Salon Appointment System:** A flexible, business-agnostic booking platform.
+## What I work with
+
+**Design:** UX Research · User Flows · Information Architecture · 
+Dashboard Design · Systems Thinking · Figma
+
+**Code:** HTML · CSS · JavaScript · Astro · React · Node.js · 
+SQL · Supabase · Python · Git
 
 ---
 
-### 🎓 Education & Certifications
-* **BSc in Computer Science** (In Progress) | University of London
-* **Bachelor’s Degree in Psychology** (10+ Distinctions) | North-West University
-* **Software Engineering Bootcamp** | HyperionDev
-* **Certifications:** CompTIA A+, WatchGuard Network Security, AWS Cloud Practitioner (In Progress).
+## What makes me a bit different
+
+Most junior designers can't read a middleware error. 
+I can. I know what an API failure state looks like from 
+the user's side and the engineer's side. 
+I design for the edge cases most people ignore.
 
 ---
 
-### 📬 Connect With Me
-[![LinkedIn](https://img.shields.io/badge/linkedin-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/juane-boonzaaier/) 
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:juanebnz@gmail.com)
+## Find me
+
+🌐 [Portfolio](https://www.juanebnzz.co.za)  
+💼 [LinkedIn](https://linkedin.com/in/juane-boonzaaier)  
+📩 juanebnz@gmail.com
 
 ---
-> "Juane tackles challenges with both creativity and dedication, consistently producing high-quality results." — **Eric Abraham, HyperBoliq**
+
+*Currently open to remote junior product design roles — UK, EU, US preferred.*
