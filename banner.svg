@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="320" viewBox="0 0 1280 320">
+  <!-- Mist ground -->
+  <rect width="1280" height="320" fill="#EEF2EA"/>
+  <!-- Short mandarin accent line under the role -->
+  <rect x="64" y="236" width="88" height="6" rx="3" fill="#FD550A"/>
+
+  <!-- Name in forest, role line with "builds" in mandarin -->
+  <text x="64" y="138" font-family="Bricolage Grotesque ExtraBold, Bricolage Grotesque" font-weight="800" font-size="64" fill="#015D47">Juané Boonzaaier</text>
+  <text x="64" y="196" font-family="Bricolage Grotesque ExtraBold, Bricolage Grotesque" font-weight="800" font-size="34" fill="#10201A">Product manager who <tspan fill="#FD550A">builds</tspan></text>
+  <text x="172" y="244" font-family="DM Sans Medium, DM Sans" font-weight="500" font-size="18" fill="#4A5A52">Psychology to tech · Idea to shipped product</text>
+
+  <!-- Forest block with the tagline, crest yellow as the one spark -->
+  <rect x="800" y="40" width="440" height="240" rx="12" fill="#015D47"/>
+  <text font-family="Bricolage Grotesque ExtraBold, Bricolage Grotesque" font-weight="800" font-size="38" fill="#EEF2EA">
+    <tspan x="840" y="122">Write the vision.</tspan>
+    <tspan x="840" y="172">Make it plain.</tspan>
+    <tspan x="840" y="222" fill="#E0F354">Run with it.</tspan>
+  </text>
+</svg>
